@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Home on leo&#39;s blog</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content in Home on leo&#39;s blog</description>
+    <generator>Hugo</generator>
+    <language>en-US</language>
+    <lastBuildDate>Fri, 13 Mar 2026 17:33:24 -0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hello World</title>
+      <link>http://localhost:1313/posts/2026/03/13/hello-world/</link>
+      <pubDate>Fri, 13 Mar 2026 17:33:24 -0300</pubDate>
+      <guid>http://localhost:1313/posts/2026/03/13/hello-world/</guid>
+      <description>&lt;h1 id=&#34;hello-world&#34;&gt;Hello, world!&lt;/h1&gt;&#xA;&lt;h2 id=&#34;what-is-this-blog-about&#34;&gt;What is this blog about&lt;/h2&gt;&#xA;&lt;p&gt;I have no ambitions with this. I just want to build a blog to record thoughts, things I learn, silly little tips, and write about what I enjoy whenever life gives me some spare time. Welcome, whatever it is you came here for :)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>http://localhost:1313/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/</guid>
+      <description>&lt;h2 id=&#34;about&#34;&gt;About&lt;/h2&gt;&#xA;&lt;p&gt;I currently work in IT support within an industrial environment, focused on maintaining and supporting critical manufacturing systems that keep production lines running. My work is closely connected to the factory floor, where technology, operations, and reliability meet.&lt;/p&gt;&#xA;&lt;p&gt;I am particularly interested in areas such as &lt;strong&gt;Industrial Internet of Things (IIoT)&lt;/strong&gt;, &lt;strong&gt;Artificial Intelligence&lt;/strong&gt;, and practical applications of modern AI technologies like &lt;strong&gt;LLMs&lt;/strong&gt;, &lt;strong&gt;RAG&lt;/strong&gt;, and &lt;strong&gt;Python-based data workflows&lt;/strong&gt; within industrial contexts. I enjoy exploring how software and data can improve efficiency, visibility, and decision-making in manufacturing environments.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

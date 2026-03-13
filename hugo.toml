@@ -1,0 +1,50 @@
+baseURL = 'https://henrikkudesu.github.io/'
+languageCode = 'en-US'
+title = "leo's blog"
+theme = 'hugo-xmin'
+enableRobotsTXT = true
+
+[taxonomies]
+tag = 'tags'
+
+[permalinks]
+posts = '/posts/:year/:month/:day/:slug/'
+
+[params]
+description = 'Just another personal website.'
+footer = '&copy; henrikkudesu {Year} | [GitHub](https://github.com/henrikkudesu) | [RSS](/index.xml)'
+
+[menu]
+[[menu.main]]
+name = 'Home'
+url = '/'
+weight = 1
+
+[[menu.main]]
+name = 'Posts'
+url = '/posts/'
+weight = 2
+
+[[menu.main]]
+name = 'Tags'
+url = '/tags/'
+weight = 3
+
+[[menu.main]]
+name = 'About'
+url = '/about/'
+weight = 4
+
+[markup]
+[markup.goldmark]
+[markup.goldmark.renderer]
+unsafe = true
+[markup.goldmark.extensions.passthrough]
+enable = true
+[markup.goldmark.extensions.passthrough.delimiters]
+block = [['\\[', '\\]'], ['$$', '$$']]
+inline = [['\\(', '\\)']]
+
+[caches]
+[caches.images]
+dir = ':cacheDir/images'
