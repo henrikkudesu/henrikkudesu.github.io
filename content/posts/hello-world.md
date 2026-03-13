@@ -3,7 +3,6 @@ title = 'Hello World'
 date = '2026-03-13T17:33:24-03:00'
 draft = false
 author = 'leonardo'
-description = 'Hello, World!'
 tags = ['hello, world']
 +++
 

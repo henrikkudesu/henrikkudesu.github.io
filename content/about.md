@@ -1,3 +1,11 @@
++++
+title = 'About'
+author = 'leonardo'
+description = 'IT support in industrial environments, with interests in IIoT, AI, and technology in manufacturing.'
+draft = false
+tags = ['about', 'profile', 'iiot', 'ai', 'manufacturing']
++++
+
 ## About
 
 I currently work in IT support within an industrial environment, focused on maintaining and supporting critical manufacturing systems that keep production lines running. My work is closely connected to the factory floor, where technology, operations, and reliability meet.
